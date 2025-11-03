@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "aspirin",
+      "description": "Aspirin tablets in a bottle",
+      "imageUrl": "https://images.unsplash.com/photo-1573883430161-de43a5c74d3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhc3BpcmluJTIwdGFibGV0c3xlbnwwfHx8fDE3NjIxMzI0NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "aspirin tablets"
+    },
+    {
+      "id": "ibuprofen",
+      "description": "Ibuprofen pills on a surface",
+      "imageUrl": "https://images.unsplash.com/photo-1676395379258-4b650bd2360c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aWJ1cHJvZmVuJTIwcGlsbHN8ZW58MHx8fHwxNzYyMTMyNDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ibuprofen pills"
+    },
+    {
+      "id": "thermometer",
+      "description": "A modern digital thermometer",
+      "imageUrl": "https://images.unsplash.com/photo-1685660477677-cd5af79e057d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkaWdpdGFsJTIwdGhlcm1vbWV0ZXJ8ZW58MHx8fHwxNzYyMDYzNzAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital thermometer"
+    },
+    {
+      "id": "vitamin-c",
+      "description": "Bottle of Vitamin C supplements",
+      "imageUrl": "https://images.unsplash.com/photo-1546548970-71785318a17b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aXRhbWluJTIwY3xlbnwwfHx8fDE3NjIxMzI0NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vitamin c"
+    },
+    {
+      "id": "band-aids",
+      "description": "A box of adhesive bandages",
+      "imageUrl": "https://images.unsplash.com/photo-1606591076886-199d54ddf1cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhZGhlc2l2ZSUyMGJhbmRhZ2VzfGVufDB8fHx8MTc2MjA5NjA1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "adhesive bandages"
+    },
+    {
+      "id": "syrup",
+      "description": "A bottle of cough syrup",
+      "imageUrl": "https://images.unsplash.com/photo-1554591203-ca1d96dd13a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y291Z2glMjBzeXJ1cHxlbnwwfHx8fDE3NjIxMzI0NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cough syrup"
+    },
+    {
+      "id": "face-mask",
+      "description": "A box of surgical face masks",
+      "imageUrl": "https://images.unsplash.com/photo-1580680639239-49c20331b0d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYWNlJTIwbWFza3N8ZW58MHx8fHwxNzYyMTMyNDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "face masks"
+    },
+    {
+      "id": "protein-shake",
+      "description": "A container of protein nutritional shake powder",
+      "imageUrl": "https://images.unsplash.com/photo-1693996046865-19217d179161?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm90ZWluJTIwc2hha2V8ZW58MHx8fHwxNzYyMDA1NjA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "protein shake"
+    },
+    {
+      "id": "paracetamol",
+      "description": "Paracetamol tablets",
+      "imageUrl": "https://images.unsplash.com/photo-1629451565902-4c40a51b374e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwYXJhY2V0YW1vbCUyMHRhYmxldHN8ZW58MHx8fHwxNzYyMTMyNDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paracetamol tablets"
+    },
+    {
+      "id": "hand-sanitizer",
+      "description": "A bottle of hand sanitizer gel",
+      "imageUrl": "https://images.unsplash.com/photo-1586162544865-6878ac726bba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYW5kJTIwc2FuaXRpemVyfGVufDB8fHx8MTc2MjA0NDYzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand sanitizer"
+    },
+    {
+      "id": "sunscreen",
+      "description": "A tube of sunscreen lotion",
+      "imageUrl": "https://images.unsplash.com/photo-1689414748960-0498d6675f20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdW5zY3JlZW4lMjBsb3Rpb258ZW58MHx8fHwxNzYyMDg0ODUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunscreen lotion"
+    },
+    {
+      "id": "probiotics",
+      "description": "A bottle of probiotic capsules",
+      "imageUrl": "https://images.unsplash.com/photo-1668440241182-b9c93a5b6a1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9iaW90aWMlMjBjYXBzdWxlc3xlbnwwfHx8fDE3NjIxMzI0NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "probiotic capsules"
+    }
+  ]
 }
